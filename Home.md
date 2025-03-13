@@ -218,7 +218,31 @@ for(let i = 0; i <= 3; i++){
 console.log(msj)
 ```
 
-- Bucles While  
+- Bucles While
+
+**Ej 01**
+
+```js
+let contador = 0;
+while(contador <= 5){
+    console.log(contador)
+    contador++;
+}
+console.log("") // para evitar que repita el último número
+```  
+
+¿Qué valor tiene el `contador` después de ejecutar este bucle?
+
+Ejemplo de cuentra atrás con while:
+
+```js
+let contador = 5;
+while(contador >= 0){
+    console.log(contador)
+    contador--;
+}
+console.log("")
+```
 
 - Bucles Do..While  
 
