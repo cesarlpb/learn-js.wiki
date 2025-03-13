@@ -1,23 +1,26 @@
-Welcome to the `learn-js` wiki!
+## Libro de Javascript
 
 <div style="text-align:center;">
   <img src="https://github.com/user-attachments/assets/041e1b58-b63d-4313-885b-6e6ea693617c" width="250">
 </div>
 
-## Páginas
-
-- [Glosario de JS](https://github.com/cesarlpb/learn-js/wiki/Glosario-de-JS)
-
 ## Temario
+
+### 0. Introducción
+
+Este es mi primer intento de crear un manual de programación y Javascript. Los primeros temas son introductorios sobre el manual y programación:
+- [Introducción](./temas/00.Intro/00.Introducción.md)
+- [Programación](./temas/01.Programacion/01.Programación.md)
 
 ### 1. Fundamentos de la Programación
 
-Este tema abarca los conceptos esenciales para comenzar a programar. Se introducen las variables, que son los contenedores para almacenar datos, y se explican las estructuras de control fundamentales como los condicionales y los bucles (For, While y Do..While) para dirigir el flujo del programa. Además, se aborda la introducción a las funciones, que permiten encapsular y reutilizar código.
+Estos temas abarcan los conceptos esenciales para comenzar a programar. 
 
-**Contenidos:**  
-- Las variables  
-- Condicionales 1  
-- Condicionales 2  
+- [Las variables](./temas/02.Variables/02.Variables.md)
+- [Los operadores](./temas/02.Variables/2.1.Operadores.md)
+
+- Condicionales 1: bucle if, switch, ternario  
+- Condicionales 2: bucles for, while, do-while
 
 **Ej 01**
 
