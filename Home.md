@@ -60,6 +60,18 @@ if(cuadradoEsperado == x2){
 }
 ```
 
+Usando ternario:
+
+```js
+let msj = "";
+msj = cuadradoEsperado == x2 ? "✅ Es correcto ✅" : "❌ No es correcto ❌";
+console.log(msj)
+```
+
+**Ej 03**
+
+
+
 - Bucles For  
 - Bucles While  
 - Bucles Do..While  
