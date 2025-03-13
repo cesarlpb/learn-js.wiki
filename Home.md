@@ -244,6 +244,17 @@ while(contador >= 0){
 console.log("")
 ```
 
+**Ej 02**
+
+```js
+let num = Number.parseInt(prompt("Introduce un número del 1 al 5:"));
+console.log("Has introducido el número:", num);
+while(num < 1 || num > 5){
+    num = Number.parseInt(prompt("Introduce un número del 1 al 5:"));
+    console.log("Has introducido el número:", num);
+}
+```
+
 - Bucles Do..While  
 
 - Funciones: introducción  
