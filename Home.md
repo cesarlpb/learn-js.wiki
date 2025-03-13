@@ -179,6 +179,30 @@ for(let i = 0; i <= num; i++){
 str += "]" // y añadimos el corchete de cierre
 console.log(str)
 ```
+
+**Ej 02**
+
+```js
+let num = Number.parseInt(prompt("Introduce un número positivo:"));
+let msj = "";
+// condiciones para hacer una cuenta atrás desde num a 0:
+for(let i = num; i >= 0; i--){
+    if(i > 0){
+    msj += i + ",";
+    } else {
+        msj += i;
+    }
+}
+console.log(msj);
+```
+
+**Ej 03**
+```js
+let num = Number.parseInt(prompt("Introduce un número positivo:"))
+for(let i = 0; i < num; i += 2){
+    console.log(i)
+}
+```
 - Bucles While  
 - Bucles Do..While  
 - Funciones: introducción  
