@@ -6,10 +6,10 @@ Desde siempre, me ha gustado enseñar así que ahora me dedico habitualmente a e
 Este es mi primer intento de escribir un manual sobre Javascript así que espero feedback constructivo... 🤠
 
 <div>
-  <img src="empty.png" alt="spacer" width="250" height="0">
-  <img src="profile.jpg" alt="César Patiño" width="250">
-  <img src="js-logo.png" alt="Logo Js" width="250">
-  <img src="empty.png" alt="spacer" width="250" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/profile.jpg" alt="César Patiño" width="250">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/js-logo.png" alt="Logo Js" width="250">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
 </div>
 
 El libro [*Eloquent JavaScript*](https://www.eloquentjavascript.es/) nos invita a reflexionar sobre la naturaleza de la programación y nuestra relación con las computadoras. Se destaca que, aunque creemos crear sistemas a nuestra imagen, la máquina es una entidad muy distinta, regida únicamente por lógica, reglas y precisión.
@@ -34,13 +34,13 @@ El dominio de la programación requiere práctica, paciencia y la disposición a
 
 > Es imposible aprender a programar sin aprender de los errores. Así que aquí te dejo uno para que te vayas acostumbrando a verlos:
 
-![Captura de error en JS](image.png)
+![Captura de error en JS](https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/image.png)
 
 > El camino del código es duro, pero muy satisfactorio.
 
 ¡Nos vemos!
 
 <div>
-  <img src="empty.png" alt="spacer" width="750" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="750" height="0">
   <a href="../02.Variables/index.md">Siguiente tema: Variables</a>
 </div>
