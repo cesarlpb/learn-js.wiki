@@ -133,7 +133,6 @@ console.log("Precio Final:", precioFinal.toFixed(2), "€")
 
 Imprimir los 10 primeros números:
 ```js
-let suma = 0;
 for(let i = 0; i < 10; i++){
   console.log(i)
 }
