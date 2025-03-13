@@ -18,6 +18,20 @@ Este tema abarca los conceptos esenciales para comenzar a programar. Se introduc
 - Las variables  
 - Condicionales 1  
 - Condicionales 2  
+
+**Ej 01**
+```js
+let num1 = Number(prompt("Introduce el primer número:"));
+let num2 = Number(prompt("Introduce el segundo número:"));
+if(num1 > num2){
+    console.log("El primer número es mayor")
+} else if (num1 < num2) {
+    console.log("El segundo número es mayor")
+} else{
+    console.log("Los números son iguales")
+}
+```
+
 - Bucles For  
 - Bucles While  
 - Bucles Do..While  
