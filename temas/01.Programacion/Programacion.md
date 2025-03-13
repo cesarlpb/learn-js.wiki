@@ -49,6 +49,8 @@ Algunos conceptos que te ayudarán por el camino...
   }
   ```
 
+  Encontrarás más términos en el [Glosario de JS](./Glosario-de-JS.md).
+
 ## ¿Por qué es útil aprender a programar?
 
 - **Resolución de Problemas:**  
