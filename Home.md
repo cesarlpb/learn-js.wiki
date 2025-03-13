@@ -70,7 +70,48 @@ console.log(msj)
 
 **Ej 03**
 
+**Ej 04**
+```js
+let menuElegido = prompt("Elige menú (carne, pescado, verdura):");
+switch(menuElegido){
+    case "carne":
+        console.log("vino tinto")
+        break;
+    case "pescado":
+        console.log("vino blanco")
+        break;
+    case "verdura":
+        console.log("agua")
+        break;
+    default:
+        console.log("elija carne, pescado o verdura")
+}
+```
 
+con números como opciones:
+```js
+let menuElegido = Number.parseInt(prompt("Elige menú (1=carne, 2=pescado, 3=verdura):"));
+switch(menuElegido){
+    case 1:
+        console.log("vino tinto")
+        break;
+    case 2:
+        console.log("vino blanco")
+        break;
+    case 3:
+        console.log("agua")
+        break;
+    default:
+        console.log("elija carne, pescado o verdura")
+}
+```
+
+Para evitar problemas con caracteres que escribe el usuario, a menudo podemos añadir `toLowerCase()` al input del usuario.
+Además, si queremos evitar espacios en blanco antes y después de las palabras, añadimos `trim()`:
+```js
+let menuElegido = prompt("Elige menú (carne, pescado, verdura):").toLowerCase().trim();
+...
+```
 
 - Bucles For  
 - Bucles While  
