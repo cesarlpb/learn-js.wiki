@@ -45,6 +45,21 @@ msj = num1 > num2
 console.log(msj);
 ```
 
+**Ej 02**
+
+```js
+let x = Number(prompt("Introduce el primer número:"));
+let x2 = Number(prompt("Introduce su cuadrado:"));
+
+let cuadradoEsperado = x * x;
+
+if(cuadradoEsperado == x2){
+    console.log("✅ Correcto")
+} else {
+    console.log("❌ No es correcto")
+}
+```
+
 - Bucles For  
 - Bucles While  
 - Bucles Do..While  
