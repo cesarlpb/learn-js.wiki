@@ -113,6 +113,22 @@ let menuElegido = prompt("Elige menú (carne, pescado, verdura):").toLowerCase()
 ...
 ```
 
+**Ej 09**
+
+```js
+let precioBase = Number(prompt("Introduce el precio base:"))
+let descuento = 0; // %
+if(precioBase > 100 && precioBase <= 300){
+    descuento = 5;
+} else if (precioBase > 300 && precioBase <= 500){
+    descuento = 10;
+} else if (precioBase > 500){
+    descuento = 15;
+}
+let precioFinal = precioBase - precioBase * descuento / 100
+console.log("Precio Final:", precioFinal.toFixed(2), "€")
+```
+
 - Bucles For  
 - Bucles While  
 - Bucles Do..While  
