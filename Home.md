@@ -207,6 +207,20 @@ for(let i = 0; i < num; i += 2){
 - Bucles Do..While  
 - Funciones: introducción  
 
+**Ej 08**
+
+Dibujar triángulo de 3 filas / columnas:
+```js
+let msj = "";
+for(let i = 0; i <= 3; i++){
+    for(let j = 0; j <= i; j++){
+        msj += "* "
+    }
+    msj += "\n";
+}
+console.log(msj)
+```
+
 ---
 
 ### 2. Estructuras de Datos y Programación Orientada a Objetos
