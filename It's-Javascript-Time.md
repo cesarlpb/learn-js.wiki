@@ -69,3 +69,5 @@ Welcome to the `learn-js` wiki!
 - **Responsive Design (Diseño Responsivo)**: Diseño web que se adapta a cualquier tamaño de pantalla.
 - **Framework Front-end**: Herramientas o bibliotecas para crear aplicaciones escalables en el lado del cliente.
 - **Bundler**: Herramienta que compila y agrupa el código fuente junto con sus dependencias en un solo paquete.
+
+
