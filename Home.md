@@ -20,7 +20,9 @@ Este tema abarca los conceptos esenciales para comenzar a programar. Se introduc
 - Condicionales 2  
 
 <div id="ej-01"></div>
+
 **Ej 01**
+
 ```js
 let num1 = Number(prompt("Introduce el primer número:"));
 let num2 = Number(prompt("Introduce el segundo número:"));
