@@ -1,6 +1,8 @@
 Welcome to the `learn-js` wiki!
 
-![image](https://github.com/user-attachments/assets/5f08d041-e1fe-4fd2-825e-2320b52a5ade)
+<div>
+  <img src="https://github.com/user-attachments/assets/5f08d041-e1fe-4fd2-825e-2320b52a5ade" width="250">
+</div>
 
 ## Glosario
 
