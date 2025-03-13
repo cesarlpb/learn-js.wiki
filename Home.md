@@ -130,6 +130,24 @@ console.log("Precio Final:", precioFinal.toFixed(2), "€")
 ```
 
 - Bucles For  
+
+Imprimir los 10 primeros números:
+```js
+let suma = 0;
+for(let i = 0; i < 10; i++){
+  console.log(i)
+}
+```
+
+**Suma del 1 al 100:**
+
+```js
+let suma = 0;
+for(let i = 0; i <= 100; i++){
+    suma = suma + i;
+}
+console.log("Suma del 1 al 100:", suma)
+```
 - Bucles While  
 - Bucles Do..While  
 - Funciones: introducción  
