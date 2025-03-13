@@ -147,6 +147,38 @@ for(let i = 0; i <= 100; i++){
 }
 console.log("Suma del 1 al 100:", suma)
 ```
+
+**Ej 01**
+
+```js
+let num = Number.parseInt(prompt("Introduce un número entero:"));
+let str = "[";
+for(let i = 0; i <= num; i++){
+    if(i < num){
+        str += i + ", ";    
+    } else {
+        str += i
+    }
+}
+str += "]"
+console.log(str)
+```
+
+Evitamos añadir la `, ` final con un `if` dentro del bucle `for`:
+
+```js
+let num = Number.parseInt(prompt("Introduce un número entero:"));
+let str = "["; // para representarlo entre corchetes añadimos el primero
+for(let i = 0; i <= num; i++){
+    if(i < num){
+        str += i + ", ";    
+    } else {
+        str += i
+    }
+}
+str += "]" // y añadimos el corchete de cierre
+console.log(str)
+```
 - Bucles While  
 - Bucles Do..While  
 - Funciones: introducción  
