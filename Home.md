@@ -255,6 +255,16 @@ while(num < 1 || num > 5){
 }
 ```
 
+Variante iniciando `num` como cero para que se ejecute el bucle while:
+
+```js
+let num = 0;
+while(num < 1 || num > 5){
+    num = Number.parseInt(prompt("Introduce un número del 1 al 5:"));
+    console.log("Has introducido el número", num);
+}
+```
+
 - Bucles Do..While  
 
 - Funciones: introducción  
