@@ -19,8 +19,12 @@ Estos temas abarcan los conceptos esenciales para comenzar a programar.
 - [Las variables](./02.Variables.md)
 - [Los operadores](./2.1.Operadores.md)
 
-- Condicionales 1: bucle if, switch, ternario  
-- Condicionales 2: bucles for, while, do-while
+- [Condicionales 1: bucle if, if-else, else](./3.1.Condicionales)
+- [Condicionales 2: switch, ternario](./3.2.Condicionales)
+
+- [Bucle for](./3.3.For)
+- [Bucle while](./3.4.While)
+- [Bucle do-while](./3.5.Do-while)
 
 **Ej 01**
 
