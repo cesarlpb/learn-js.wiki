@@ -26,23 +26,6 @@ Estos temas abarcan los conceptos esenciales para comenzar a programar.
 - [Bucle while](./3.4.While)
 - [Bucle do-while](./3.5.Do-while)
 
-- Bucles Do..While  
-```js
-do{
-    console.log("Hola desde do-while")
-}while(false)
-
-// se ejecuta una vez
-```
-
-Mientras qué:
-
-```js
-while(false){
-    console.log("Hola desde while")
-}
-// no se ejecuta 
-```
 
 - Funciones: introducción  
 
