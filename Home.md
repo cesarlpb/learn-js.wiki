@@ -266,6 +266,22 @@ while(num < 1 || num > 5){
 ```
 
 - Bucles Do..While  
+```js
+do{
+    console.log("Hola desde do-while")
+}while(false)
+
+// se ejecuta una vez
+```
+
+Mientras qué:
+
+```js
+while(false){
+    console.log("Hola desde while")
+}
+// no se ejecuta 
+```
 
 - Funciones: introducción  
 
