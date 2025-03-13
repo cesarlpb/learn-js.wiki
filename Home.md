@@ -203,9 +203,6 @@ for(let i = 0; i < num; i += 2){
     console.log(i)
 }
 ```
-- Bucles While  
-- Bucles Do..While  
-- Funciones: introducción  
 
 **Ej 08**
 
@@ -220,6 +217,12 @@ for(let i = 0; i <= 3; i++){
 }
 console.log(msj)
 ```
+
+- Bucles While  
+
+- Bucles Do..While  
+
+- Funciones: introducción  
 
 ---
 
