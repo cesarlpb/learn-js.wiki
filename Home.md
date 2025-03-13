@@ -21,6 +21,8 @@ Este tema abarca los conceptos esenciales para comenzar a programar. Se introduc
 
 **Ej 01**
 
+**Método 1: bucle if - if else - else** 
+
 ```js
 let num1 = Number(prompt("Introduce el primer número:"));
 let num2 = Number(prompt("Introduce el segundo número:"));
@@ -31,6 +33,16 @@ if(num1 > num2){
 } else{
     console.log("Los números son iguales")
 }
+```
+
+**Método 2: ternario**
+
+```js
+let msj = "";
+msj = num1 > num2 
+    ? "num1 es mayor" : num1 < num2 
+    ? "num1 es menor" : "num1 es igual a num2";
+console.log(msj);
 ```
 
 - Bucles For  
