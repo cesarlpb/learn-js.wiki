@@ -9,7 +9,7 @@
 ### 0. Introducción
 
 Este es mi primer intento de crear un manual de programación y Javascript. Los primeros temas son introductorios sobre el manual y programación:
-- [Introducción](/00.Introducción)
+- [Introducción](./00.Introducción)
 - [Programación](/01.Programación)
 
 ### 1. Fundamentos de la Programación
