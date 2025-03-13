@@ -10,14 +10,14 @@
 
 Este es mi primer intento de crear un manual de programación y Javascript. Los primeros temas son introductorios sobre el manual y programación:
 - [Introducción](./00.Introducción)
-- [Programación](/01.Programación)
+- [Programación](./01.Programación)
 
 ### 1. Fundamentos de la Programación
 
 Estos temas abarcan los conceptos esenciales para comenzar a programar. 
 
-- [Las variables](/02.Variables.md)
-- [Los operadores](/2.1.Operadores.md)
+- [Las variables](./02.Variables.md)
+- [Los operadores](./2.1.Operadores.md)
 
 - Condicionales 1: bucle if, switch, ternario  
 - Condicionales 2: bucles for, while, do-while
