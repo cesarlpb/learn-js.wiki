@@ -70,7 +70,7 @@ La práctica es esencial para afianzar los conocimientos. En este tema se propon
 - Ejercicios con el objeto String  
 - Ejercicios con el objeto Date
 
-### Otras cositas de JS
+### Otras cositas de JS
 
 - Temporal: https://developer.mozilla.org/en-US/blog/javascript-temporal-is-coming/
 
