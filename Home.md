@@ -6,13 +6,18 @@
 
 ## Temario
 
-### 0. Introducción
+### Introducción
 
-Este es mi primer intento de crear un manual de programación y Javascript. Los primeros temas son introductorios sobre el manual y programación:
+<details>
+  <summary>Descripción</summary>
+  <p>Este es mi primer intento de crear un manual de programación y Javascript.</p>
+  <p>Los primeros temas son introductorios sobre el manual y programación:</p>
+</details>
+
 - [Introducción](./00.Introducción)
 - [Programación](./01.Programación)
 
-### 1. Fundamentos de la Programación
+### Fundamentos de la Programación en Javascript
 
 Estos temas abarcan los conceptos esenciales para comenzar a programar. 
 
@@ -31,7 +36,7 @@ Estos temas abarcan los conceptos esenciales para comenzar a programar.
 
 ---
 
-### 2. Estructuras de Datos y Programación Orientada a Objetos
+### Estructuras de Datos y Programación Orientada a Objetos
 
 En este tema se tratan las estructuras que permiten organizar y manejar la información de forma eficiente, así como los principios básicos de la programación orientada a objetos. Se aprende a utilizar arrays como contenedores de datos y se introduce el concepto de clases y objetos para modelar entidades y comportamientos en el código.
 
@@ -41,7 +46,7 @@ En este tema se tratan las estructuras que permiten organizar y manejar la infor
 
 ---
 
-### 3. Manipulación del DOM y Manejo de Eventos
+### Manipulación del DOM y Manejo de Eventos en Web
 
 Este tema está enfocado en el desarrollo web. Se explica cómo interactuar con el Documento HTML mediante el DOM, permitiendo modificar la estructura, estilo y contenido de las páginas. Además, se abordan los conceptos básicos de eventos, fundamentales para crear aplicaciones web interactivas que respondan a las acciones del usuario.
 
@@ -51,7 +56,7 @@ Este tema está enfocado en el desarrollo web. Se explica cómo interactuar con 
 
 ---
 
-### 4. Ejercicios Prácticos con Objetos Específicos
+### Ejercicios Prácticos con Objetos Específicos: Métodos
 
 La práctica es esencial para afianzar los conocimientos. En este tema se proponen ejercicios que involucran el uso de objetos específicos como Array, String y Date. Estos ejercicios permiten aplicar lo aprendido de forma práctica, reforzando el manejo y las operaciones comunes sobre estos tipos de datos.
 
@@ -64,4 +69,7 @@ La práctica es esencial para afianzar los conocimientos. En este tema se propon
 
 - Temporal: https://developer.mozilla.org/en-US/blog/javascript-temporal-is-coming/
 
+### Proyectos
+
+Vamos a usar todo lo que hemos aprendido y más para hacer cosas :) 🚀
 
