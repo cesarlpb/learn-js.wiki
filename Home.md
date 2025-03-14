@@ -21,10 +21,10 @@
 ### Fundamentos de la Programación en Javascript
 
 <details>
-<summary>Descripción</summary>
-<br>
-<p>Estos temas abarcan los conceptos esenciales para comenzar a programar, desde las variables hasta los bloques básicos de bucles.</p>
-<details>
+    <summary>Descripción</summary>
+    <br>
+    <p>Estos temas abarcan los conceptos esenciales para comenzar a programar, desde las variables hasta los bloques básicos de bucles.</p>
+</details>
 
 - [Las variables](./02.Variables.md)
 - [Los operadores](./2.1.Operadores.md)
