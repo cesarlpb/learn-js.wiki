@@ -10,6 +10,7 @@
 
 <details>
   <summary>Descripción</summary>
+  <br>
   <p>Este es mi primer intento de crear un manual de programación y Javascript.</p>
   <p>Los primeros temas son introductorios sobre el manual y programación:</p>
 </details>
@@ -19,7 +20,11 @@
 
 ### Fundamentos de la Programación en Javascript
 
-Estos temas abarcan los conceptos esenciales para comenzar a programar. 
+<details>
+<summary>Descripción</summary>
+<br>
+<p>Estos temas abarcan los conceptos esenciales para comenzar a programar, desde las variables hasta los bloques básicos de bucles.</p>
+<details>
 
 - [Las variables](./02.Variables.md)
 - [Los operadores](./2.1.Operadores.md)
