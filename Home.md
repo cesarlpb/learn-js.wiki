@@ -1,7 +1,9 @@
 ## Libro de Javascript
 
-<div style="text-align:center;">
+<div>
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="350" height="0">
   <img src="https://github.com/user-attachments/assets/041e1b58-b63d-4313-885b-6e6ea693617c" width="250">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="350" height="0">
 </div>
 
 ## Temario
@@ -155,9 +157,9 @@ Manejo avanzado de Estado
 - Desarrollo de un proyecto que combine lo aprendido (usar hooks, formularios, manejo de estado, y nuevas características de React 19).
 
 <div>
-  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="150" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
   <img src="https://github.com/cesarlpb/learn-js/wiki/i-use-react.webp" alt="I use React" width="300">
-  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="150" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
 </div>
 
 
