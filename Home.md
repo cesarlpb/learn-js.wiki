@@ -75,7 +75,8 @@ La práctica es esencial para afianzar los conocimientos. En este tema se propon
 ### Librerías
 
 #### Introducción a React (React 18 y React 19)
-###### Módulo 1: Introducción a React
+
+##### Módulo 1: Introducción a React
 
 - ¿Qué es React?
 - Definición y propósito de React como una biblioteca para construir interfaces de usuario.
