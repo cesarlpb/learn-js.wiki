@@ -2,7 +2,7 @@
 
 <div>
   <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="350" height="0">
-  <img src="https://github.com/user-attachments/assets/041e1b58-b63d-4313-885b-6e6ea693617c" width="250">
+  <img src="https://github.com/user-attachments/assets/041e1b58-b63d-4313-885b-6e6ea693617c" width="200">
   <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="350" height="0">
 </div>
 
@@ -122,7 +122,13 @@ La práctica es esencial para afianzar los conocimientos. En este tema se propon
 
 `midudev` lo explica en este vídeo con la beta de React 19:
 
-[![Vídeo de Midudev](https://img.youtube.com/vi/u6h2ZACBgko/hqdefault.jpg)](https://www.youtube.com/watch?v=u6h2ZACBgko&ab_channel=midulive)
+<div>
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="200" height="0">
+  <a href="https://www.youtube.com/watch?v=u6h2ZACBgko&ab_channel=midulive">
+    <img src="https://img.youtube.com/vi/u6h2ZACBgko/hqdefault.jpg" width="500" alt="Vídeo de midudev sobre React 19">
+  </a>
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="200" height="0">
+</div>
 
 - Introducción a las nuevas características de React 19.
 - Actions: Explicación de las nuevas Actions en React 19 y cómo reemplazan la necesidad de múltiples estados (en formularios y actualizaciones de datos).
@@ -157,9 +163,9 @@ Manejo avanzado de Estado
 - Desarrollo de un proyecto que combine lo aprendido (usar hooks, formularios, manejo de estado, y nuevas características de React 19).
 
 <div>
-  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="300" height="0">
   <img src="https://github.com/cesarlpb/learn-js/wiki/i-use-react.webp" alt="I use React" width="300">
-  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="250" height="0">
+  <img src="https://github.com/cesarlpb/learn-js/wiki/temas/00.Intro/empty.png" alt="spacer" width="300" height="0">
 </div>
 
 
